@@ -1,0 +1,29 @@
+// tsconfig.app.json (Đã sửa lỗi)
+{
+  "compilerOptions": {
+    /* Thiết lập cơ bản */
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "types": ["vite/client"],
+    "skipLibCheck": true,
+    "jsx": "react-jsx",
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true, // GIỮ nguyên nếu bạn muốn dùng import type { Post }
+    "moduleDetection": "force",
+    "noEmit": true,
+
+    /* Linting và Strictness */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "forceConsistentCasingInFileNames": true // Đã thêm theo đề xuất
+  },
+  "include": ["src"]
+}
